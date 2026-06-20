@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Wpf.Core" Version="24.1.0" />
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+    <PackageReference Include="NHibernate" Version="5.5.0" />
+    <PackageReference Include="Oracle.ManagedDataAccess" Version="23.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EnterpriseWPFApp.Application\EnterpriseWPFApp.Application.csproj" />
+    <ProjectReference Include="..\EnterpriseWPFApp.Infrastructure\EnterpriseWPFApp.Infrastructure.csproj" />
+    <ProjectReference Include="..\EnterpriseWPFApp.Shared\EnterpriseWPFApp.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

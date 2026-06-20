@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NHibernate" Version="5.5.0" />
+    <PackageReference Include="Oracle.ManagedDataAccess" Version="23.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EnterpriseWPFApp.Domain\EnterpriseWPFApp.Domain.csproj" />
+    <ProjectReference Include="..\EnterpriseWPFApp.Shared\EnterpriseWPFApp.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
